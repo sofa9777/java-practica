@@ -1,0 +1,2 @@
+[2026-10-30T13:21:49.434805] SUCCESS: Добавлена партия лекарства: Drug{name='paracetamol', expiryDate=2027-12-12, quantity=44}
+[2026-10-31T07:40:24.662047] SUCCESS: Добавлена партия лекарства: Drug{name='amoksiclav', expiryDate=2028-12-09, quantity=56}
